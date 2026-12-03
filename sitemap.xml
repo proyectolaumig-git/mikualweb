@@ -1,39 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mikual.com/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://mikual.com/diagnostico.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://mikual.com/soluciones-operacion.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://mikual.com/soluciones-ejecucion.html</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://mikual.com/soluciones-informacion.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/"/>
   </url>
   <url>
     <loc>https://mikual.com/metodo.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/metodo.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/diagnostico.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/diagnostico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/diagnostico.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/diagnostico.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/soluciones-operacion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-operacion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-operacion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-operacion.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/soluciones-ejecucion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-ejecucion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-ejecucion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-ejecucion.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/soluciones-informacion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-informacion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-informacion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-informacion.html"/>
   </url>
   <url>
     <loc>https://mikual.com/nosotros.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/nosotros.html"/>
   </url>
   <url>
     <loc>https://mikual.com/agendar-llamada.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/agendar-llamada.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/agendar-llamada.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/agendar-llamada.html"/>
   </url>
   <url>
     <loc>https://mikual.com/en/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/metodo.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/metodo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/metodo.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/diagnostico.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/diagnostico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/diagnostico.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/diagnostico.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/soluciones-operacion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-operacion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-operacion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-operacion.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/soluciones-ejecucion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-ejecucion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-ejecucion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-ejecucion.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/soluciones-informacion.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/soluciones-informacion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/soluciones-informacion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/soluciones-informacion.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/nosotros.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/nosotros.html"/>
+  </url>
+  <url>
+    <loc>https://mikual.com/en/agendar-llamada.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mikual.com/agendar-llamada.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mikual.com/en/agendar-llamada.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mikual.com/agendar-llamada.html"/>
   </url>
 </urlset>

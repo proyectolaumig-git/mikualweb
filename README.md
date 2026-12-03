@@ -28,7 +28,8 @@ Código del sitio web de **MIKUAL · Solutions Technology Lab**, laboratorio de 
 
 ## Seguridad
 
-- No hay servidor, base de datos, formularios, cuentas ni cookies propias.
+- No hay servidor, base de datos, formularios ni cuentas.
+- La analítica (Google Analytics mediante Google Tag Manager) solo se carga si el visitante acepta las cookies en el aviso del sitio; su elección puede cambiarse desde «Preferencias de cookies».
 - El repositorio no contiene llaves, contraseñas ni datos privados.
 - Cada página incluye una política de seguridad de contenido (CSP) que solo permite recursos del propio sitio y de los servicios externos que usa.
 
